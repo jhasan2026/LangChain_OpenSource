@@ -1,0 +1,4 @@
+{"role": "human", "content": "Hi, can you explain generative AI?"}
+{"role": "ai", "content": "Sure! Generative AI is..."}
+{"role": "human", "content": "Give me an example."}
+{"role": "ai", "content": "An example of generative AI is ChatGPT."}
