@@ -55,5 +55,5 @@
          2. Vector Stored Retriever   [==>](8_Retriver/1_Based_on_Data_Source/2_Retrieve_From_Vector_Stores_FAISS.ipynb)    
       2. Search Method Based
          1. Maximum Marginal Retriever   [==>](8_Retriver/2_Search_Based_Method/1_Maximum_Marginal_Retriever.ipynb)     
-9. RAG
+9. **RAG**
    1. Youtube Chatbot   [==>](9_RAG_Applications/1_Youtube_Chatbot.ipynb)
